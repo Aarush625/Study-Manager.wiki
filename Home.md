@@ -24,7 +24,8 @@
 <hr data-start="607" data-end="610">
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment--><h2 data-start="612" data-end="639">🔑 Authentication System</h2>
+<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
 Feature | Description
 -- | --
 Sign Up | User registration with hashed password
@@ -33,6 +34,8 @@ Logout | Clears auth token (if implemented)
 Middleware | Protects private routes
 No Firebase | Entirely from scratch!
 
-</body></html><!--EndFragment-->
+</div></div><!--EndFragment-->
 </body>
 </html>
+<html>
+<body>
