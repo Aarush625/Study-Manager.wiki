@@ -1,41 +1,48 @@
-<html>
-<body>
-<!--StartFragment--><h1 data-start="151" data-end="181">📚 Task &amp; Book Logger – Wiki</h1>
-<p data-start="183" data-end="379">Welcome to the official documentation for the <strong data-start="229" data-end="255">Task &amp; Book Logger App</strong> – a pure-code, full-stack application built with ❤️, <strong data-start="309" data-end="323">Express.js</strong>, <strong data-start="325" data-end="336">MongoDB</strong>, and custom-made <strong data-start="354" data-end="378">authentication logic</strong>.</p>
-<hr data-start="381" data-end="384">
-<h2 data-start="386" data-end="402">🔧 Built With</h2>
-<ul data-start="404" data-end="605">
-<li data-start="404" data-end="442">
-<p data-start="406" data-end="442">🟦 <strong data-start="409" data-end="423">Express.js</strong> – Custom REST APIs</p>
-</li>
-<li data-start="443" data-end="487">
-<p data-start="445" data-end="487">🍃 <strong data-start="448" data-end="459">MongoDB</strong> – Integrated NoSQL database</p>
-</li>
-<li data-start="488" data-end="522">
-<p data-start="490" data-end="522">🔐 <strong data-start="493" data-end="503">Bcrypt</strong> – Password hashing</p>
-</li>
-<li data-start="523" data-end="563">
-<p data-start="525" data-end="563">✍️ <strong data-start="528" data-end="547">Pure JavaScript</strong> – No frameworks</p>
-</li>
-<li data-start="564" data-end="605">
-<p data-start="566" data-end="605">📁 <strong data-start="569" data-end="605">4162+ lines of hand-written code, Before CHATGPT ERA</strong></p>
-</li>
-</ul>
-<hr data-start="607" data-end="610">
-<html>
-<body>
-<!--StartFragment--><h2 data-start="612" data-end="639">🔑 Authentication System</h2>
-<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
-Feature | Description
--- | --
-Sign Up | User registration with hashed password
-Login | JWT/token-based or session auth
-Logout | Clears auth token (if implemented)
-Middleware | Protects private routes
-No Firebase | Entirely from scratch!
+# 📚 Todo & Book Tracker with MongoDB and Custom Express.js API
 
-</div></div><!--EndFragment-->
-</body>
-</html>
-<html>
-<body>
+This project is a personal productivity tool combining a todo list and a book logging application. It features a robust backend built with Express.js, a MongoDB database for data persistence, and a custom-built authentication system with password hashing for secure user management. The entire application comprises approximately 4162 lines of meticulously crafted code.
+
+## ✨ Features
+
+* **📝 Todo List:**
+    * Create, read, update, and delete tasks.
+    * Mark tasks as completed.
+    * Organize tasks efficiently.
+* **📖 Book Logging:**
+    * Add books with details like title, author, and status (e.g., "To Read," "Reading," "Finished").
+    * Track your reading progress.
+    * Maintain a digital library of your books.
+* **💾 MongoDB Integration:**
+    * Utilizes MongoDB for persistent storage of todo tasks and book information.
+* **⚙️ Custom Express.js API:**
+    * All backend logic and API endpoints are developed from scratch using Express.js.
+    * Provides a well-structured and efficient API for the frontend to interact with.
+* **🔒 Custom Authentication System:**
+    * Secure user registration and login.
+    * Implements password hashing for enhanced security of user credentials.
+
+## 🚀 Technologies Used
+
+* **Backend:** Node.js, Express.js
+* **Database:** MongoDB
+* **Security:** Password Hashing
+
+## Endpoints
+
+Here are some example API endpoints you might find in this application:
+
+* `POST /registeruser`: Register a new user.
+* `POST /loginuser`: Log in an existing user and receive an authentication token.
+* `GET /getTodos`: Get all todo tasks for the authenticated user.
+* `POST /addTodo`: Create a new todo task.
+* `DELETE /deleteTodo`: Delete a todo task.
+
+**(Note:** This is a general example; the actual endpoints and their functionalities might differ in your specific implementation.)
+
+## 🤝 Contributing
+
+As this is a personal project, contributions are not currently being actively solicited. However, feel free to reach out if you have any suggestions or feedback!
+
+## 🧑‍💻 Author
+
+[Aarush A. Ranjan]
